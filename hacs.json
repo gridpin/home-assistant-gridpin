@@ -1,0 +1,19 @@
+{
+  "name": "GridPin",
+  "country": [
+    "AU",
+    "BR",
+    "CA",
+    "DE",
+    "ES",
+    "FR",
+    "IT",
+    "MX",
+    "NL",
+    "NZ",
+    "PL",
+    "RS",
+    "US"
+  ],
+  "homeassistant": "2026.3.0"
+}
