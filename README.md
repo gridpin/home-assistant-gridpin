@@ -31,8 +31,11 @@ The server answers everyone who can reach its port: keep it inside your network.
 
 With [HACS](https://hacs.xyz):
 
-1. HACS → three dots → *Custom repositories* → `https://github.com/gridpin/home-assistant-gridpin`, type *Integration*.
+1. In HACS, search for *GridPin*.
 2. Download *GridPin* and restart Home Assistant.
+
+If the search does not find it yet, add the repository by hand: HACS → three dots → *Custom repositories* →
+`https://github.com/gridpin/home-assistant-gridpin`, type *Integration*, then download as above.
 
 Or copy the folder `custom_components/gridpin` into the `custom_components` folder of your configuration and restart.
 
